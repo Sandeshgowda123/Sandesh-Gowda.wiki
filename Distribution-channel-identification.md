@@ -1,0 +1,5 @@
+Distribution channel identification:
+      The distribution of water on the Earth’s surface is extremely uneven. Only 3% of water on the surface is fresh; the remaining 97% resides in the ocean. Of fresh water, again 69% resides in glaciers, 30% underground, and less than 1% is located in lakes, rivers, and swamps. 
+      Water pollution is the major health hazard effecting a developing and developed countries alike. Global picture of water and health has strong local dimension with some 1.1 billion people still lacking access to improved drinking water sources and 2.4 billion to adequate sanitisation. Water borne diseases spread through contaminated drinking water system with feces and urine of infected animals and people. 
+      So that everyone should have clean and purified water. Our concern is also same.  Our product Hot and Cold water dispenser provides clean and purified hot and cold water separately which is suitable for health. And our product is cheaper than available one. So, even rural people also can buy our product.  
+          “Thousand have lived without love, not one without water.” So, please save the water and secure your future. 
