@@ -1,0 +1,7 @@
+Welcome to the Sandesh-Gowda wiki!
+     "No water, no life. No blue, no green". As it says without water there is no life. Water is vital source for all known form of life. Water is a constant remainder that life repeats. It is the only element that has visible cycle. 
+      Purified water is the water that has been mechanically filtered/ processed to remove impurities to make it suitable for use. Water filter reduce risk of gastrointestinal diseases more than 
+33% by removing Cryptosporidium and Giardia from drinking water. People need clean water and water.          
+       Purifier removes impurities, and hence lowering the contamination. These purifiers use components like UV choke for RO, Reverse osmosis element, water purifier bulk head, flow resistors, coils etc.,  and it can give cold and hot water separately by using components like water heater, compressor, condenser, evaporator etc. which is more expensive and hence it is not affordable by common people.  
+        Hence we are introducing a ‘Hot and Cold water Dispenser with Purifier’ in a single system using less components. It can drive using DC supply. It works with a simple mechanism and hence less expensive, which can be even affordable by common people. 
+        With the inspiration of Digital India, this project aims at modernizing Hot and Cold water dispenser technology by using Hot and Cold unit pad and make use of efficient products that are compatible and economical so that it supports MAKE IN INDIA. 
